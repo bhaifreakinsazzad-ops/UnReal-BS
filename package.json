@@ -26,7 +26,7 @@
     "clsx": "^2.1.1",
     "framer-motion": "^12.42.2",
     "lucide-react": "^1.25.0",
-    "next": "16.3.5",
+    "next": "16.5.0",
     "next-auth": "^5.0.0-beta.32",
     "next-intl": "^4.13.3",
     "react": "19.2.4",
@@ -48,7 +48,7 @@
     "eslint-config-next": "16.3.5",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   },
   "overrides": {
     "dompurify": "3.4.13"
