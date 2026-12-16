@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UnReal Systems</string>
+    <string name="cd_brand_logo">UnReal Systems logo</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_toggle_language">Switch language</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_copy_text">Copy message</string>
+    <string name="cd_read_aloud">Read aloud</string>
+    <string name="cd_stop_reading">Stop reading</string>
+    <string name="cd_clear_chat">Clear chat</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_add_new">Add new</string>
+    <string name="cd_open_external">Open in browser</string>
+</resources>
